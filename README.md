@@ -1,5 +1,7 @@
 # Hi, I'm Charlotte
 
+I co-founded [Black Cat AI Labs](https://blackcatlabs.ai/), an independent AI security and safety research lab.
+
 I study how AI systems respond to untrusted content and social pressure. My background in psychology shapes the questions I bring to AI security research, red teaming, and bug bounty work.
 
 ## AI security and adversarial robustness
